@@ -1,0 +1,15 @@
+node_modules/
+.env
+.expo/
+dist/
+
+# Hardhat
+packages/contracts/cache/
+packages/contracts/artifacts/
+packages/contracts/typechain-types/
+
+# Server
+packages/server/dist/
+
+# Expo
+expo-env.d.ts
